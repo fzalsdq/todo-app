@@ -1,0 +1,2 @@
+# Requirements for Todo App
+rich>=10.0.0
